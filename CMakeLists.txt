@@ -7,4 +7,5 @@ add_executable(plusipractica main.cpp
         test.cpp
         textfile6.cpp
         textfile10.cpp
-        textfile2.cpp)
+        textfile2.cpp
+        textfile17.cpp)
